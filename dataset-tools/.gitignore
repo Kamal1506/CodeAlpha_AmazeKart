@@ -1,0 +1,39 @@
+# Ignore node modules
+node_modules/
+package-lock.json
+
+# Ignore environment files
+.env
+.env.local
+.env.*.local
+
+# Ignore config with real credentials
+config.js
+config.json
+*.config.js
+!*.example.js  # Don't ignore example files
+
+# Ignore large data files
+data/*.json
+!data/sample-*.json  # Keep small sample files
+!data/example-*.json
+megaProducts.json
+products-*.json
+data-*.json
+
+# Ignore log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db

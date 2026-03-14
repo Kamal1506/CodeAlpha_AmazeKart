@@ -1,0 +1,16 @@
+{
+  "name": "amazekart-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "fix-images.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "mongodb": "^7.1.0"
+  }
+}

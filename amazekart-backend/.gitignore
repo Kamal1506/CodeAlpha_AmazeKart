@@ -1,0 +1,27 @@
+# Secret properties
+src/main/resources/application-prod.properties
+src/main/resources/application-secret.properties
+src/main/resources/application.properties
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Build files
+target/
+*.jar
+*.war
+*.log
+
+# System files
+.DS_Store
+Thumbs.db

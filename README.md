@@ -1,7 +1,6 @@
 # 🛍️ AmazeKart - Social Commerce Marketplace
 
-<div align="center">
-  <img src="https://images.pexels.com/photos/6311392/pexels-photo-6311392.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="AmazeKart Banner" width="800"/>
+
   
   [![Java](https://img.shields.io/badge/Java-17-blue.svg)](https://www.oracle.com/java/)
   [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.1.5-brightgreen.svg)](https://spring.io/projects/spring-boot)
