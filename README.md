@@ -376,7 +376,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-For any queries or support, please email: kamalyt1717@example.com
+For any queries or support, please email: kamalak1506@gmail.com
 
 ---
 
